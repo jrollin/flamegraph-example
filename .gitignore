@@ -1,0 +1,5 @@
+/target
+/data
+/sample.txt
+# stray profiling output at repo root; committed flamegraphs live in docs/
+/*.svg

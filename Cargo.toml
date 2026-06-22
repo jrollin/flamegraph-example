@@ -1,0 +1,28 @@
+[package]
+name = "csv-report"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "csv_report"
+path = "src/lib.rs"
+
+[[bin]]
+name = "slow"
+path = "src/slow.rs"
+
+[[bin]]
+name = "fast"
+path = "src/fast.rs"
+
+[[bin]]
+name = "mid"
+path = "src/mid.rs"
+
+[dependencies]
+rayon = "1"
+regex = "1"
+
+[profile.bench]
+inherits = "release"
+debug = true
